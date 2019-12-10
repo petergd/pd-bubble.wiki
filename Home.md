@@ -20,47 +20,47 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Tests output explanation
 
-**pd-bubble**
+#### pd-bubble
 
-canSpeak
+_**canSpeak**_
 
 _✓ checks if browser can use speechSynthesis from Web Speech API, return will be true or false_
 
-queue
+_**queue**_
 
 _✓ this is the messages queue it is an empty array [] upon initialization_
 
-speechSynthesis
+_**speechSynthesis**_
 
 _✓ loads speech synthesis utterance_
 
-forceSpeakBubble
+_**forceSpeakBubble**_
 
 _✓ check if bubble messages are enforced to be spoken upon click_
 
-delayTime
+_**delayTime**_
 
 _✓ this is the delay time that a user can set for each bubble as a threshold in the total delay time until the bubble closes. Value should be 0 in the constructor_
 
-bbIcons
+_**bbIcons**_
 
 _✓ @font-face string containing the appropriate CSS for the icon fonts used_
 
 _✓ check that string holds certain CSS rules relative to the @font-face declaration_
 
-sRoot
+_**sRoot**_
 
 _✓ Checks that component is attached to DOM and is equal to <pd-bubble>_
 
 _✓ Checks that component is attached to DOM and has empty innerHTML_
 
-initSpeechSynthesis()
+_**initSpeechSynthesis()**_
 
 _✓ Checks speechSynthesisUtterance after custom element is rendered_
 
 _✓ Checks speechSynthesis selected language "en-US" after being checked if it is supported by Web Speech API_
 
-getColors()
+_**getColors()**_
 
 _✓ Get foreground and background colors of the message bubble on type "warning"_
 
@@ -74,7 +74,7 @@ _✓ Get foreground and background colors of the message bubble on type "help"_
 
 _✓ Get foreground and background colors of the message bubble on type "success"_
 
-bubble()
+_**bubble()**_
 
 _✓ Creates a message bubble of type - warning
 
@@ -88,13 +88,13 @@ _✓ Creates a message bubble of type - info_
 
 _✓ Creates a message bubble of type - success_
 
-Adding bubble messages by changing text attribute on a rendered element
+_**Adding bubble messages by changing text attribute on a rendered element**_
 
 _✓ pd-bubble_
 
-Array
+##### Array
 
-#indexOf()
+_**indexOf()**_
 
 _✓ should return -1 when the value is not present. This is a demo test to check that the response from the testing framework is ok._
 
