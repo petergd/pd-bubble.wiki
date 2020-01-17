@@ -2,6 +2,11 @@
 
 A custom web component that can be used in web applications or websites. It provides a container for several types of messages to a user, such as "success", "error", "warning", "forbidden", "info", "help". There is also option to listen the message on browsers supporting SpeechSynthesis of the Web Speech API.
 
+### Examples
+ - [Basic implementation with Font Icons](https://jsfiddle.net/pdarmis/vkp240sq)
+
+ - [Basic Implementation with Unicode Emojis](https://jsfiddle.net/pdarmis/vkp240sq/15/)
+
 ## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
